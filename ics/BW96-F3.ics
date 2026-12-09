@@ -264,4 +264,49 @@ URL:https://www.fussball.de/spiel/egenbuettel-5f-jun-j2-blau-weiss-96-3f-ju
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:8c11f3c6933e19ce59173ddad92d530d5dc13725ed6b27f2b157e2a59b6f2a6f@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261209T183946Z
+DTSTART;TZID=Europe/Berlin:20270117T133000
+DTEND;TZID=Europe/Berlin:20270117T134000
+SUMMARY:Blau-Weiß 96 3.F-Jun. (J2) - Blau-Weiß 96 4.F-Jun. (J3)
+DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nhttps://www.fussball.de/spiel/
+ blau-weiss-96-3f-jun-j2-blau-weiss-96-4f-jun-j3/-/spiel/0329C00SG0000000VS
+ 5489BUVV5V31CI
+URL:https://www.fussball.de/spiel/blau-weiss-96-3f-jun-j2-blau-weiss-96-4f-
+ jun-j3/-/spiel/0329C00SG0000000VS5489BUVV5V31CI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:efdfd89b79e22d972b804b8a077e4862624e4b8fa22374ad7a339d8dae86c5b4@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261209T183946Z
+DTSTART;TZID=Europe/Berlin:20270117T135000
+DTEND;TZID=Europe/Berlin:20270117T140000
+SUMMARY:Cosmos Wedel 3.F-Jun. (J1) - Blau-Weiß 96 3.F-Jun. (J2)
+DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nhttps://www.fussball.de/spiel/
+ cosmos-wedel-3f-jun-j1-blau-weiss-96-3f-jun-j2/-/spiel/0329C00SLK000000VS5
+ 489BUVV5V31CI
+URL:https://www.fussball.de/spiel/cosmos-wedel-3f-jun-j1-blau-weiss-96-3f-j
+ un-j2/-/spiel/0329C00SLK000000VS5489BUVV5V31CI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:185504f1464ce56c0a40bce740339dc235c33aa9c1a2b1748da9ae865f97cfd4@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261209T183946Z
+DTSTART;TZID=Europe/Berlin:20270117T142000
+DTEND;TZID=Europe/Berlin:20270117T143000
+SUMMARY:Blau-Weiß 96 3.F-Jun. (J2) - Holm 2.F-Jun. (J1)
+DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nhttps://www.fussball.de/spiel/
+ blau-weiss-96-3f-jun-j2-holm-2f-jun-j1/-/spiel/0329C00SUC000000VS5489BUVV5
+ V31CI
+URL:https://www.fussball.de/spiel/blau-weiss-96-3f-jun-j2-holm-2f-jun-j1/-/
+ spiel/0329C00SUC000000VS5489BUVV5V31CI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
