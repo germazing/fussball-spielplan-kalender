@@ -26,33 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6c45f48bcd53af1f729cba8bca9e4659b65ad55ed912e4d8de5fd7e2e27eb77a@fussba
- ll-spielplan-kalender
-DTSTAMP:20261116T202342Z
-DTSTART;TZID=Europe/Berlin:20261031T113000
-DTEND;TZID=Europe/Berlin:20261031T114000
-SUMMARY:[o.E.] Halstenbek-R. - Kinderfestival - Blau-Weiß 96 3.F-Jun. (J2)
-DESCRIPTION:Wettbewerb: Hallen-Vereinsturnier\nStatus: o.E.
-STATUS:CANCELLED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:503a86531403316cc94a549f0d8c8208b777933d57d187668558119cb9e4cbd3@fussba
- ll-spielplan-kalender
-DTSTAMP:20261116T202342Z
-DTSTART;TZID=Europe/Berlin:20261107T111000
-DTEND;TZID=Europe/Berlin:20261107T112000
-SUMMARY:[o.E.] Halstenbek-Rellingen 7.F-Jun. (J3) - Blau-Weiß 96 3.F-Jun. 
- (J2)
-DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nStatus: o.E.\nhttps://www.fuss
- ball.de/spiel/halstenbek-rellingen-7f-jun-j3-blau-weiss-96-3f-jun-j2/-/spi
- el/0329C00CTO000000VS5489BUVV5V31CI
-URL:https://www.fussball.de/spiel/halstenbek-rellingen-7f-jun-j3-blau-weiss
- -96-3f-jun-j2/-/spiel/0329C00CTO000000VS5489BUVV5V31CI
-STATUS:CANCELLED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:fb57010044ba324c9ccc6932a46ea9cf1e1af1f7ccfa9fb34dadf1c370acbc2f@fussba
  ll-spielplan-kalender
 DTSTAMP:20261116T202342Z
@@ -162,46 +135,46 @@ END:VEVENT
 BEGIN:VEVENT
 UID:da4bd81e7b5bdff00cceafd7172a74779d97a0a2bace5cce6e86d87bde84933f@fussba
  ll-spielplan-kalender
-DTSTAMP:20261116T202342Z
+DTSTAMP:20261212T202202Z
 DTSTART;TZID=Europe/Berlin:20261212T130000
 DTEND;TZID=Europe/Berlin:20261212T131000
-SUMMARY:Blau-Weiß 96 3.F-Jun. (J2) - TuS Appen 1.F-Jun. (J1)
-DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nhttps://www.fussball.de/spiel/
- blau-weiss-96-3f-jun-j2-tus-appen-1f-jun-j1/-/spiel/0329C00J8G000000VS5489
- BUVV5V31CI
+SUMMARY:[o.E.] Blau-Weiß 96 3.F-Jun. (J2) - TuS Appen 1.F-Jun. (J1)
+DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nStatus: o.E.\nhttps://www.fuss
+ ball.de/spiel/blau-weiss-96-3f-jun-j2-tus-appen-1f-jun-j1/-/spiel/0329C00J
+ 8G000000VS5489BUVV5V31CI
 URL:https://www.fussball.de/spiel/blau-weiss-96-3f-jun-j2-tus-appen-1f-jun-
  j1/-/spiel/0329C00J8G000000VS5489BUVV5V31CI
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cac42628aae655bb6e11d41731715d5f4aefeece91186d89f021f3200b15fbd8@fussba
  ll-spielplan-kalender
-DTSTAMP:20261116T202342Z
+DTSTAMP:20261212T202202Z
 DTSTART;TZID=Europe/Berlin:20261212T133000
 DTEND;TZID=Europe/Berlin:20261212T134000
-SUMMARY:Blau-Weiß 96 3.F-Jun. (J2) - FC Elmshorn 1.F-Jun. (J1)
-DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nhttps://www.fussball.de/spiel/
- blau-weiss-96-3f-jun-j2-fc-elmshorn-1f-jun-j1/-/spiel/0329C00JHK000000VS54
- 89BUVV5V31CI
+SUMMARY:[o.E.] Blau-Weiß 96 3.F-Jun. (J2) - FC Elmshorn 1.F-Jun. (J1)
+DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nStatus: o.E.\nhttps://www.fuss
+ ball.de/spiel/blau-weiss-96-3f-jun-j2-fc-elmshorn-1f-jun-j1/-/spiel/0329C0
+ 0JHK000000VS5489BUVV5V31CI
 URL:https://www.fussball.de/spiel/blau-weiss-96-3f-jun-j2-fc-elmshorn-1f-ju
  n-j1/-/spiel/0329C00JHK000000VS5489BUVV5V31CI
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:54fdb3c199e338940c06f75e9c7a47c9e7a2a468f3a7517faf17b694ee7fb79e@fussba
  ll-spielplan-kalender
-DTSTAMP:20261116T202342Z
+DTSTAMP:20261212T202202Z
 DTSTART;TZID=Europe/Berlin:20261212T135000
 DTEND;TZID=Europe/Berlin:20261212T140000
-SUMMARY:Rantzau 2.F-Jun. (J1) - Blau-Weiß 96 3.F-Jun. (J2)
-DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nhttps://www.fussball.de/spiel/
- rantzau-2f-jun-j1-blau-weiss-96-3f-jun-j2/-/spiel/0329C00JN0000000VS5489BU
- VV5V31CI
+SUMMARY:[o.E.] Rantzau 2.F-Jun. (J1) - Blau-Weiß 96 3.F-Jun. (J2)
+DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nStatus: o.E.\nhttps://www.fuss
+ ball.de/spiel/rantzau-2f-jun-j1-blau-weiss-96-3f-jun-j2/-/spiel/0329C00JN0
+ 000000VS5489BUVV5V31CI
 URL:https://www.fussball.de/spiel/rantzau-2f-jun-j1-blau-weiss-96-3f-jun-j2
  /-/spiel/0329C00JN0000000VS5489BUVV5V31CI
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -306,6 +279,21 @@ DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nhttps://www.fussball.de/spiel/
  V31CI
 URL:https://www.fussball.de/spiel/blau-weiss-96-3f-jun-j2-holm-2f-jun-j1/-/
  spiel/0329C00SUC000000VS5489BUVV5V31CI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7c1f9ecf0458616c96a4a296a538e226d8a9ebffbf1057f5271d256fe9147477@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261212T202202Z
+DTSTART;TZID=Europe/Berlin:20270117T145000
+DTEND;TZID=Europe/Berlin:20270117T150000
+SUMMARY:TuS Holstein 2.F-Jun. (J1) - Blau-Weiß 96 3.F-Jun. (J2)
+DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nhttps://www.fussball.de/spiel/
+ tus-holstein-2f-jun-j1-blau-weiss-96-3f-jun-j2/-/spiel/0329C00T70000000VS5
+ 489BUVV5V31CI
+URL:https://www.fussball.de/spiel/tus-holstein-2f-jun-j1-blau-weiss-96-3f-j
+ un-j2/-/spiel/0329C00T70000000VS5489BUVV5V31CI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
