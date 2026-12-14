@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fb57010044ba324c9ccc6932a46ea9cf1e1af1f7ccfa9fb34dadf1c370acbc2f@fussba
- ll-spielplan-kalender
-DTSTAMP:20261116T202342Z
-DTSTART;TZID=Europe/Berlin:20261107T114000
-DTEND;TZID=Europe/Berlin:20261107T115000
-SUMMARY:[o.E.] Blau-Weiß 96 3.F-Jun. (J2) - Union Tornesch 4.F-Jun. (J1)
-DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nStatus: o.E.\nhttps://www.fuss
- ball.de/spiel/blau-weiss-96-3f-jun-j2-union-tornesch-4f-jun-j1/-/spiel/032
- 9C00D00000000VS5489BUVV5V31CI
-URL:https://www.fussball.de/spiel/blau-weiss-96-3f-jun-j2-union-tornesch-4f
- -jun-j1/-/spiel/0329C00D00000000VS5489BUVV5V31CI
-STATUS:CANCELLED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:933648fc9ce4cbbe81930b671330f1ae53b0802ef51e134afaeae9b8e31e9991@fussba
  ll-spielplan-kalender
 DTSTAMP:20261116T202342Z
@@ -144,6 +129,21 @@ DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nStatus: o.E.\nhttps://www.fuss
  8G000000VS5489BUVV5V31CI
 URL:https://www.fussball.de/spiel/blau-weiss-96-3f-jun-j2-tus-appen-1f-jun-
  j1/-/spiel/0329C00J8G000000VS5489BUVV5V31CI
+STATUS:CANCELLED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6c62c299bd1d75f8411678b32087419429e183c0f3714d0872cf7dc11ece7ab5@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261214T215624Z
+DTSTART;TZID=Europe/Berlin:20261212T131000
+DTEND;TZID=Europe/Berlin:20261212T132000
+SUMMARY:[o.E.] Teutonia 05 8.F-Jun. (J4) - Blau-Weiß 96 3.F-Jun. (J2)
+DESCRIPTION:Wettbewerb: Hallen-Kreisturnier\nStatus: o.E.\nhttps://www.fuss
+ ball.de/spiel/teutonia-05-8f-jun-j4-blau-weiss-96-3f-jun-j2/-/spiel/0329C0
+ 0JBS000000VS5489BUVV5V31CI
+URL:https://www.fussball.de/spiel/teutonia-05-8f-jun-j4-blau-weiss-96-3f-ju
+ n-j2/-/spiel/0329C00JBS000000VS5489BUVV5V31CI
 STATUS:CANCELLED
 TRANSP:OPAQUE
 END:VEVENT
